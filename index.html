@@ -1,165 +1,352 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-
+<!doctype html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<meta name="google-site-verification" content="hyVUgITmYiRcjPrXFyF5XdfqeCVEWGV_sHSTd__MJJg" />
-
-<title>Yunzhe Li - Ph.D., Shanghai Jiao Tong University</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="hyVUgITmYiRcjPrXFyF5XdfqeCVEWGV_sHSTd__MJJg" />
+  <meta name="description" content="Yunzhe Li (李蕴哲) — mobile computing, wearable sensing and edge AI. Research, publications and code.">
+  <link rel="icon" href="data:,">
+  <title>Yunzhe Li (李蕴哲)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #42474d;
+      --heading: #327ba8;
+      --link: #2173a7;
+      --title: #215ab1;
+      --muted: #59677a;
+    }
+    * { box-sizing: border-box }
+    html { scroll-padding-top: 32px; -webkit-text-size-adjust: 100% }
+    body {
+      max-width: 970px; margin: 0 auto; width: 88%;
+      padding: clamp(64px, 8.8vw, 118px) 0 80px;
+      font: 17px/1.56 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--text); background: #fff;
+      display: grid; grid-template-columns: 244px minmax(0, 1fr);
+      gap: clamp(40px, 5.4vw, 72px); align-items: start;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, p, ul { margin: 0 }
+    h1, h2 { color: var(--heading); line-height: 1.25; font-weight: 650 }
+    h1 { margin: 26px 0 10px; font-size: 27px; letter-spacing: -.025em }
+    h1 span { white-space: nowrap; font-size: 18px; font-weight: 500; margin-left: 3px; letter-spacing: 0 }
+    h2 { font-size: 21px; letter-spacing: -.013em; margin-bottom: 16px }
+    a { color: var(--link); text-decoration: none; text-underline-offset: .16em }
+    a:hover { color: #164f87; text-decoration: underline }
+    a:focus-visible { outline: 2px solid var(--title); outline-offset: 3px }
+    .icon { width: 1em; height: 1em; flex: none }
+    .with-icon, .meta a { display: inline-flex; gap: .33em; align-items: center }
+    .profile { text-align: center; line-height: 1.55; font-size: 15.5px; padding-top: 15px }
+    @media (min-width: 761px) and (min-height: 600px) {
+      .profile { position: sticky; top: 56px }
+    }
+    .portrait {
+      width: 180px; height: 180px; display: block; margin: 0 auto;
+      border-radius: 20%; object-fit: cover; object-position: center 18%;
+    }
+    .email { display: inline-block; margin-top: 10px; color: var(--text) }
+    .contacts { display: flex; gap: 17px; justify-content: center; margin-top: 9px; font-size: 15px }
+    .contacts a:first-child .icon { width: 1.24em; height: 1.24em }
+    main { min-width: 0 }
+    section + section { margin-top: 34px }
+    #about p + p { margin-top: 15px }
+    #about p { text-wrap: pretty }
+    ul { list-style: none; padding: 0 }
+    .dated { font-size: 16px; line-height: 1.52 }
+    .dated li { display: grid; grid-template-columns: 86px minmax(0,1fr); gap: 10px }
+    .dated li + li { margin-top: 8px }
+    .dated a { font-weight: 500 }
+    .dated time { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .94em; padding-top: 1px }
+    .papers { padding-top: 4px }
+    .papers li { scroll-margin-top: 25px }
+    .papers li + li { margin-top: 27px }
+    .papers h3 { font-size: 17.5px; line-height: 1.39; font-weight: 600; letter-spacing: -.008em; text-wrap: pretty }
+    .papers h3 a, .meta a { color: var(--title) }
+    .authors { font-size: 15.7px; line-height: 1.52; color: #30343a; margin-top: 6px; text-wrap: pretty }
+    .authors strong { white-space: nowrap; font-weight: 700 }
+    .meta {
+      display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 17px;
+      color: #51678a; font-size: 15px; font-weight: 550; line-height: 1.48; margin-top: 6px;
+    }
+    .meta a { align-self: center }
+    .award { color: #8b4c17; font-size: .96em; font-weight: 500; font-style: italic }
+    .more { margin-top: 20px; font-size: 15.5px }
+    #awards .dated li { grid-template-columns: 50px 1fr }
+    #service { font-size: 16px }
+    #service p + p { margin-top: 10px }
+    #service strong { font-weight: 600 }
+    @media (max-width: 960px) {
+      body { width: 91%; grid-template-columns: 220px minmax(0,1fr); gap: 35px; font-size: 16px }
+      .profile { font-size: 14.5px }
+      .portrait { width: 155px; height: 155px }
+      .contacts { gap: 13px; font-size: 14px }
+      .dated { font-size: 15.5px }
+    }
+    @media (max-width: 760px) {
+      body { display: block; width: min(89%, 580px); padding: 38px 0 52px }
+      .profile {
+        display: grid; grid-template-columns: auto minmax(0, 1fr);
+        align-items: center; gap: 23px; text-align: left; padding-top: 0; margin-bottom: 33px;
+      }
+      .portrait { width: clamp(100px, 23vw, 137px); height: auto; aspect-ratio: 1 }
+      h1 { font-size: 24px; margin: 0 0 5px }
+      h1 span { font-size: 17px }
+      .email { margin-top: 5px }
+      .contacts { margin-top: 5px; justify-content: start }
+      h2 { font-size: 20px; margin-bottom: 12px }
+      section + section { margin-top: 29px }
+      .dated li { grid-template-columns: 76px minmax(0,1fr); gap: 6px }
+      .dated li + li { margin-top: 10px }
+      .papers h3 { font-size: 17px }
+      .authors { font-size: 15px }
+      .papers li + li { margin-top: 22px }
+      .meta { gap: 2px 13px; font-size: 14.5px }
+      .meta a { padding: 3px 0 }
+    }
+    @media (max-width: 480px) {
+      body { width: 89%; padding-top: 30px }
+      .profile { gap: 16px; font-size: 14px }
+      .portrait { width: 94px; height: 100px }
+      h1 { font-size: 22px }
+      h1 span { font-size: 16px }
+      .contacts { font-size: 13.8px }
+      .meta { row-gap: 0 }
+    }
+    @media (max-width: 375px) {
+      .profile { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 13px }
+      .contacts { justify-content: center }
+    }
+    @media print {
+      body { display: block; width: auto; padding: 0; font-size: 11pt }
+      .profile { position: static; text-align: left; margin-bottom: 22px; padding: 0 }
+      .portrait { float: right; height: 110px; width: 110px }
+      .contacts { justify-content: flex-start }
+      h2 { break-after: avoid }
+      li { break-inside: avoid }
+    }
+  </style>
 </head>
-
 <body id="mainpage">
-<div style="margin:0 auto;width:900px">
-<img align="right" src="./static/img/photo.jpg" width="150"/>
+  <header class="profile" id="yunzhe-li">
+    <img class="portrait" width="480" height="640" alt="Yunzhe Li" src="./static/img/photo.jpg">
+    <div>
+      <h1>Yunzhe Li <span lang="zh-Hans">李蕴哲</span></h1>
+      <p>Ph.D., 2026<br>Shanghai Jiao Tong University</p>
+      <a class="email" href="mailto:yunzhe.li.cs@gmail.com">yunzhe.li.cs@gmail.com</a>
+      <p class="contacts">
+        <a class="with-icon" href="https://scholar.google.com/citations?user=4Z3AllYAAAAJ&amp;hl=en"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>Google Scholar</a>
+        <a class="with-icon" href="https://github.com/yunzhe99"><svg class="icon github" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+      </p>
+    </div>
+  </header>
+  <main>
+    <section id="about" aria-labelledby="Bio">
+      <h2 id="Bio">About Me</h2>
+      <p>My research spans mobile computing and edge AI. I build systems that help phones and wearables recognize human activities and detect hazards on a limited power budget. I also study the reliability of large language model services.</p>
+      <p>During my Ph.D. at Shanghai Jiao Tong University (SJTU), I was advised by <a href="https://lion.sjtu.edu.cn/lionweb/member/memberDetail?id=12">Hongzi&nbsp;Zhu</a> and <a href="https://www.cs.utexas.edu/~lili/">Lili&nbsp;Qiu</a>. I was a member of the <a href="https://www.cs.sjtu.edu.cn/yjjg/810.html">Advanced Computing Institute</a> led by <a href="https://cs.sjtu.edu.cn/~guo-my/">Minyi&nbsp;Guo</a>. I earned my B.S. at Wuhan University in 2021.</p>
+    </section>
+    <section aria-labelledby="news">
+      <h2 id="news">News</h2>
+      <ul class="dated">
+        <li><time datetime="2026-11">Nov 2026</time><span>IEEE TMC accepted the journal version of <a href="#saga-tmc">Saga</a>, our work on learning from unlabeled motion data.</span></li>
+        <li><time datetime="2026-10">Oct 2026</time><span>Our training and evaluation code for <a href="#prism">Prism</a> is now on <a href="https://github.com/yunzhe99/prism">GitHub</a>.</span></li>
+        <li><time datetime="2026-10">Oct 2026</time><span>Our UbiComp paper <a href="#blinkbud">BlinkBud</a> shows how a single earbud can warn pedestrians about vehicles approaching from behind.</span></li>
+        <li><time datetime="2026-06">Jun 2026</time><span>I received my Ph.D. in Computer Science and Technology from SJTU.</span></li>
+        <li><time datetime="2026-02">Feb 2026</time><span>Our NDSS paper <a href="#thinktrap">ThinkTrap</a> examines how long LLM responses affect wait times for other users. <a href="https://www.ndss-symposium.org/wp-content/uploads/f0639-li-slides.pdf">Slides</a></span></li>
+        <li><time datetime="2025-07">Jul 2025</time><span><a href="#cope">CoPe</a> won a <a href="https://lion.sjtu.edu.cn/lionweb/publication/publicationDetail?id=143">Distinguished Paper Award</a> at IEEE ICDCS.</span></li>
+      </ul>
+    </section>
+    <section id="publications" aria-labelledby="Pb">
+      <h2 id="Pb">Selected Publications</h2>
+      <ul class="papers">
+      <li id="thinktrap">
+        <h3 id="year2026"><a href="https://www.ndss-symposium.org/ndss-paper/thinktrap-denial-of-service-attacks-against-black-box-llm-services-via-infinite-thinking/">ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Jianan&nbsp;Wang, Hongzi&nbsp;Zhu, James&nbsp;Lin, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>NDSS 2026</span>
+          <a href="https://www.ndss-symposium.org/ndss-paper/thinktrap-denial-of-service-attacks-against-black-box-llm-services-via-infinite-thinking/" aria-label="Paper — ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+          <a href="https://github.com/yunzhe99/thinktrap" aria-label="ThinkTrap code on GitHub"><svg class="icon github" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Code</a>
+        </p>
+      </li>
+      <li id="blinkbud">
+        <h3><a href="https://doi.org/10.1145/3770707">BlinkBud: Detecting Hazards from Behind via Sampled Monocular 3D Detection on a Single Earbud</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Jiajun&nbsp;Yan, Yuzhou&nbsp;Wei, Kechen&nbsp;Liu, Yize&nbsp;Zhao, Chong&nbsp;Zhang, Hongzi&nbsp;Zhu, Li&nbsp;Lu, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>UbiComp&nbsp;2026 · IMWUT&nbsp;2025</span>
+          <a href="https://doi.org/10.1145/3770707" aria-label="Paper — BlinkBud: Detecting Hazards from Behind via Sampled Monocular 3D Detection on a Single Earbud"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="saga-tmc">
+        <h3><a href="https://lion.sjtu.edu.cn/lionweb/publication/publicationDetail?id=162">Enabling General Mobile Perception via Semantic Aware Pretraining with Unlabelled IMU Data</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Facheng&nbsp;Hu, Hongzi&nbsp;Zhu, Shifan&nbsp;Zhang, Liang&nbsp;Zhang, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE TMC 2026 (to appear)</span>
+          <a href="https://lion.sjtu.edu.cn/lionweb/publication/publicationDetail?id=162" aria-label="Paper — Enabling General Mobile Perception via Semantic Aware Pretraining with Unlabelled IMU Data"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="availability">
+        <h3><a href="https://doi.org/10.1109/TDSC.2026.3689535">On the Availability Risks of Production LLM Services Under Unbounded Inference</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Jianan&nbsp;Wang, Hongzi&nbsp;Zhu, James&nbsp;Lin, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE TDSC 2026</span>
+          <a href="https://doi.org/10.1109/TDSC.2026.3689535" aria-label="Paper — On the Availability Risks of Production LLM Services Under Unbounded Inference"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="dive">
+        <h3><a href="https://doi.org/10.1109/TMC.2026.3672968">Online Edge-Assisted Video Analytics on Mobile Agents via Differential Video Encoding</a></h3>
+        <p class="authors">Hongzi&nbsp;Zhu, Jiangang&nbsp;Shen, Liang&nbsp;Zhang, <strong>Yunzhe&nbsp;Li</strong>, Shan&nbsp;Chang, Jie&nbsp;Wu, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE TMC 2026</span>
+          <a href="https://doi.org/10.1109/TMC.2026.3672968" aria-label="Paper — Online Edge-Assisted Video Analytics on Mobile Agents via Differential Video Encoding"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="prism">
+        <h3 id="year2025"><a href="https://doi.org/10.1109/INFOCOM55648.2025.11044768">Prism: Mining Task-aware Domains in Non-i.i.d. IMU Data for Flexible User Perception</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Facheng&nbsp;Hu, Hongzi&nbsp;Zhu, Quan&nbsp;Liu, Xiaoke&nbsp;Zhao, Jiangang&nbsp;Shen, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE INFOCOM 2025</span>
+          <a href="https://doi.org/10.1109/INFOCOM55648.2025.11044768" aria-label="Paper — Prism: Mining Task-aware Domains in Non-i.i.d. IMU Data for Flexible User Perception"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+          <a href="https://github.com/yunzhe99/prism" aria-label="Prism code on GitHub"><svg class="icon github" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Code</a>
+        </p>
+      </li>
+      <li id="saga">
+        <h3><a href="https://doi.org/10.1109/ICDCS63083.2025.00090">Saga: Capturing Multi-granularity Semantics from Massive Unlabelled IMU Data</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Facheng&nbsp;Hu, Hongzi&nbsp;Zhu, Shifan&nbsp;Zhang, Liang&nbsp;Zhang, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE ICDCS 2025</span>
+          <a href="https://doi.org/10.1109/ICDCS63083.2025.00090" aria-label="Paper — Saga: Capturing Multi-granularity Semantics from Massive Unlabelled IMU Data"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="cope">
+        <h3><a href="https://doi.org/10.1109/ICDCS63083.2025.00027">CoPe: Taming Collaborative 3D Perception via Lite Network Attention across Mobile Agents</a></h3>
+        <p class="authors">Shifan&nbsp;Zhang, Hongzi&nbsp;Zhu, <strong>Yunzhe&nbsp;Li</strong>, Liang&nbsp;Zhang, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE ICDCS 2025</span>
+          <a href="https://doi.org/10.1109/ICDCS63083.2025.00027" aria-label="Paper — CoPe: Taming Collaborative 3D Perception via Lite Network Attention across Mobile Agents"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+          <strong class="award">Distinguished Paper Award</strong>
+        </p>
+      </li>
+      <li id="scene">
+        <h3><a href="https://doi.org/10.1109/TMC.2025.3574766">A Scene-Aware Model Adaptation Scheme for Cross-Scene Online Inference on Mobile Devices</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Hongzi&nbsp;Zhu, Zhuohong&nbsp;Deng, Yunlong&nbsp;Cheng, Zimu&nbsp;Zheng, Liang&nbsp;Zhang, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE TMC 2025</span>
+          <a href="https://doi.org/10.1109/TMC.2025.3574766" aria-label="Paper — A Scene-Aware Model Adaptation Scheme for Cross-Scene Online Inference on Mobile Devices"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="ground">
+        <h3><a href="https://doi.org/10.1109/TPAMI.2025.3529084">Exploiting Ground Depth Estimation for Mobile Monocular 3D Object Detection</a></h3>
+        <p class="authors">Yunsong&nbsp;Zhou, Quan&nbsp;Liu, Hongzi&nbsp;Zhu, <strong>Yunzhe&nbsp;Li</strong>, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE TPAMI 2025</span>
+          <a href="https://doi.org/10.1109/TPAMI.2025.3529084" aria-label="Paper — Exploiting Ground Depth Estimation for Mobile Monocular 3D Object Detection"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="sgdrc">
+        <h3><a href="https://doi.org/10.1145/3710848.3710863">SGDRC: Software-Defined Dynamic Resource Control for Concurrent DNN Inference on NVIDIA GPUs</a></h3>
+        <p class="authors">Yongkang&nbsp;Zhang, Haoxuan&nbsp;Yu, Chenxia&nbsp;Han, Cheng&nbsp;Wang, Baotong&nbsp;Lu, <strong>Yunzhe&nbsp;Li</strong>, Zhifeng&nbsp;Jiang, Yang&nbsp;Li, Xiaowen&nbsp;Chu, Huaicheng&nbsp;Li</p>
+        <p class="meta">
+          <span>ACM PPoPP 2025</span>
+          <a href="https://doi.org/10.1145/3710848.3710863" aria-label="Paper — SGDRC: Software-Defined Dynamic Resource Control for Concurrent DNN Inference on NVIDIA GPUs"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="anole">
+        <h3 id="year2024"><a href="https://doi.org/10.1109/ICDCS60910.2024.00063">Anole: Adapting Diverse Compressed Models for Cross-Scene Prediction on Mobile Devices</a></h3>
+        <p class="authors"><strong>Yunzhe&nbsp;Li</strong>, Hongzi&nbsp;Zhu, Zhuohong&nbsp;Deng, Yunlong&nbsp;Cheng, Liang&nbsp;Zhang, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE ICDCS 2024</span>
+          <a href="https://doi.org/10.1109/ICDCS60910.2024.00063" aria-label="Paper — Anole: Adapting Diverse Compressed Models for Cross-Scene Prediction on Mobile Devices"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="novas">
+        <h3><a href="https://doi.org/10.1109/TC.2024.3416675">Novas: Tackling Online Dynamic Video Analytics With Service Adaptation at Mobile Edge Servers</a></h3>
+        <p class="authors">Liang&nbsp;Zhang, Hongzi&nbsp;Zhu, Wen&nbsp;Fei, <strong>Yunzhe&nbsp;Li</strong>, Mingjin&nbsp;Zhang, Jiannong&nbsp;Cao, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>IEEE TC 2024</span>
+          <a href="https://doi.org/10.1109/TC.2024.3416675" aria-label="Paper — Novas: Tackling Online Dynamic Video Analytics With Service Adaptation at Mobile Edge Servers"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="mogde">
+        <h3 id="year2022"><a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/0d81e6f2511fc78631ee0315fafeef9e-Abstract-Conference.html">MoGDE: Boosting Mobile Monocular 3D Object Detection with Ground Depth Estimation</a></h3>
+        <p class="authors">Yunsong&nbsp;Zhou, Quan&nbsp;Liu, Hongzi&nbsp;Zhu, <strong>Yunzhe&nbsp;Li</strong>, Shan&nbsp;Chang, Minyi&nbsp;Guo</p>
+        <p class="meta">
+          <span>NeurIPS 2022</span>
+          <a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/0d81e6f2511fc78631ee0315fafeef9e-Abstract-Conference.html" aria-label="Paper — MoGDE: Boosting Mobile Monocular 3D Object Detection with Ground Depth Estimation"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      <li id="smartso">
+        <h3 id="year2020"><a href="https://doi.org/10.1109/TMC.2020.2980842">SmartSO: Chinese Character and Stroke Order Recognition With Smartwatch</a></h3>
+        <p class="authors">Jian&nbsp;Zhang, Hongliang&nbsp;Bi, Yanjiao&nbsp;Chen, Qian&nbsp;Zhang, Zhaoyuan&nbsp;Fu, <strong>Yunzhe&nbsp;Li</strong>, Zeyu&nbsp;Li</p>
+        <p class="meta">
+          <span>IEEE TMC 2021</span>
+          <a href="https://doi.org/10.1109/TMC.2020.2980842" aria-label="Paper — SmartSO: Chinese Character and Stroke Order Recognition With Smartwatch"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        </p>
+      </li>
+      </ul>
+      <p class="more"><a href="https://scholar.google.com/citations?user=4Z3AllYAAAAJ&amp;hl=en">Full publication list on Google Scholar</a></p>
+    </section>
+    <section id="awards" aria-labelledby="Awards">
+      <h2 id="Awards">Honors &amp; Awards</h2>
+      <ul class="dated">
+        <li><time datetime="2026">2026</time><span>Shanghai Outstanding Graduate</span></li>
+        <li><time datetime="2025">2025</time><span>IEEE ICDCS Distinguished Paper Award for <a href="#cope">CoPe</a></span></li>
+        <li><time datetime="2023">2023</time><span>KubeEdge Rising Star Award, Cloud Native Computing Foundation</span></li>
+        <li><time datetime="2022">2022</time><span>Nomination Award for Excellent Teaching Assistant, Shanghai Jiao Tong University</span></li>
+        <li><time datetime="2021">2021</time><span>Outstanding Graduate of <a href="https://hyxt.whu.edu.cn/">Hongyi Honor College</a>, Wuhan University</span></li>
+      </ul>
+    </section>
+    <section id="service" aria-labelledby="Services">
+      <h2 id="Services">Academic Service</h2>
+      <p><strong>Journal reviewer</strong> for IEEE Transactions on Parallel and Distributed Systems, IEEE Internet of Things Journal, and IEEE Transactions on Vehicular Technology.</p>
+      <p><strong>Teaching assistant</strong> for CS2307 Computer Organization, Shanghai Jiao Tong University, in Spring 2022 and Fall 2022, 2023, and 2024.</p>
+    </section>
+  </main>
+  <!-- GitHub mark from Simple Icons (CC0). Other icons from Lucide.
+ISC License
 
-<h3 id="yunzhe-li"><font size="6">Yunzhe Li</font></h3>
-<p><i><font size="5"><strong>Ph.D.</strong> </i></font> </p>
-<p>Shanghai Jiao Tong University </p>
-<p><strong>Email:</strong> yunzhe.li.cs@gmail.com<br>
-<strong>Research Interest:</strong> Edge AI, Mobile Computing, AIoT </p>
-<hr>
+Copyright (c) 2026 Lucide Icons and Contributors
 
-<h3 id="Bio">Biography</h3>
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
 
-<p>I received my Ph.D. degree in 2026 from Shanghai Jiao Tong University (SJTU, China), where I was advised by <a href="https://lion.sjtu.edu.cn/member/memberDetail?id=12">Prof. Hongzi Zhu</a> and <a href="https://www.cs.utexas.edu/~lili/">Prof. Lili Qiu</a>.
-  I was a member of the <a href="https://www.cs.sjtu.edu.cn/yjjg/810.html">Advanced Computing Institute</a> at the School of Computer Science, SJTU, led by <a href="https://cs.sjtu.edu.cn/~guo-my/">Prof. Minyi Guo</a>.
-  I received my B.S. degree from Wuhan University in 2021.
-  My research work focuses on Mobile Computing, Mobile Sensing and Internet of Things.</p>
-<hr>
-<h3 id="news"><font color="blue">News</font></h3>
-<ul>
-<li><strong>[2026/11] </strong> "Saga" is accepted by IEEE TMC.
-</li>
-<li><strong>[2026] </strong> Recent papers appear in NDSS, IEEE TDSC, and IEEE TMC.
-</li>
-<li><strong>[2025/10] </strong> "BlinkBud" is accepted by Ubicomp/IMWUT 2026.
-</li>
-<li><strong>[2025/5] </strong> One paper is accepted by IEEE TMC.
-</li>
-<li><strong>[2024/12] </strong> "Prism" is accepted by IEEE INFOCOM 2025.
-</li>
-</ul>
-<hr>
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
-<h3 id="Pb">Selected Publications</h3>
-<p>For a complete list, please see <a href="https://scholar.google.com.hk/citations?user=4Z3AllYAAAAJ&hl=en">Google Scholar</a>.</p>
 
-<h3 id="year2026"><font color="#666699">2026</font></h3>
-<ul>
-<li>
-<p><strong>[TMC 2026] <font color="blue">Enabling General Mobile Perception via Semantic Aware Pretraining with Unlabelled IMU Data</font></strong><br>
-<strong>Yunzhe Li</strong>, Facheng Hu, Hongzi Zhu, Shifan Zhang, Liang Zhang, Shan Chang and Minyi Guo<br>
-IEEE Transactions on Mobile Computing</p>
-</li>
-<li>
-<p><strong>[TDSC 2026] <font color="blue">On the Availability Risks of Production LLM Services under Unbounded Inference</font></strong><br>
-<strong>Yunzhe Li</strong>, Jianan Wang, Hongzi Zhu, James Lin, Shan Chang and Minyi Guo<br>
-IEEE Transactions on Dependable and Secure Computing</p>
-</li>
-<li>
-<p><strong>[TMC 2026] <font color="blue">Online Edge-Assisted Video Analytics on Mobile Agents via Differential Video Encoding</font></strong><br>
-Hongzi Zhu, Jiangang Shen, Liang Zhang, <strong>Yunzhe Li</strong>, Shan Chang, J. Wu and Minyi Guo<br>
-IEEE Transactions on Mobile Computing</p>
-</li>
-<li>
-<p><strong>[NDSS 2026] <font color="blue">ThinkTrap: Denial-of-Service Attacks against Black-box LLM Services via Infinite Thinking</font></strong><br>
-<strong>Yunzhe Li</strong>, Jianan Wang, Hongzi Zhu, James Lin, Shan Chang and Minyi Guo<br>
-Network and Distributed System Security Symposium</p>
-</li>
-<li>
-<p><strong>[Ubicomp/IMWUT 2026] <font color="blue">BlinkBud: Detecting Hazards from Behind via Sampled Monocular 3D Detection on a Single Earbud</font></strong><br>
-<strong>Yunzhe Li</strong>, Jiajun Yan, Yuzhou Wei, Kechen Liu, Yize Zhao, Chong Zhang, Hongzi Zhu, Li Lu, Shan Chang and Minyi Guo<br>
-Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies / ACM International Joint Conference on Pervasive and Ubiquitous Computing</p>
-</li>
-</ul>
 
-<h3 id="year2025"><font color="#666699">2025</font></h3>
-<ul>
-<li>
-<p><strong>[TMC 2025] <font color="blue">A Scene-Aware Model Adaptation Scheme for Cross-Scene Online Inference on Mobile Devices</font></strong><br>
-<strong>Yunzhe Li</strong>, Hongzi Zhu, Zhuohong Deng, Yunlong Cheng, Zimu Zheng, Liang Zhang, Shan Chang and Minyi Guo<br>
-IEEE Transactions on Mobile Computing</p>
-</li>
-<li>
-<p><strong>[INFOCOM 2025] <font color="blue">Prism: Mining Task-aware Domains in Non-i.i.d. IMU Data for Flexible User Perception</font></strong><br>
-<strong>Yunzhe Li</strong>, Facheng Hu, Hongzi Zhu, Quan Liu, Xiaoke Zhao, Jiangang Shen, Shan Chang and Minyi Guo<br>
-IEEE Conference on Computer Communications</p>
-</li>
-<li>
-<p><strong>[ICDCS 2025] <font color="blue">Saga: Capturing Multi-granularity Semantics from Massive Unlabelled IMU Data for User Perception</font></strong><br>
-<strong>Yunzhe Li</strong>, Facheng Hu, Hongzi Zhu, Shifan Zhang, Liang Zhang, Shan Chang and Minyi Guo<br>
-IEEE International Conference on Distributed Computing Systems</p>
-</li>
-<li>
-<p><strong>[ICDCS 2025] <font color="blue">CoPe: Taming Collaborative 3D Perception via Lite Network Attention across Mobile Agents</font></strong> <strong><font color="red">Distinguished Paper</font></strong><br>
-Shifan Zhang, Hongzi Zhu, <strong>Yunzhe Li</strong>, Liang Zhang, Shan Chang and Minyi Guo<br>
-IEEE International Conference on Distributed Computing Systems</p>
-</li>
-<li>
-<p><strong>[TPAMI 2025] <font color="blue">Exploiting Ground Depth Estimation for Mobile Monocular 3D Object Detection</font></strong><br>
-Yunsong Zhou, Quan Liu, Hongzi Zhu, <strong>Yunzhe Li</strong>, Shan Chang and Minyi Guo<br>
-IEEE Transactions on Pattern Analysis and Machine Intelligence</p>
-</li>
-<li>
-<p><strong>[PPoPP 2025] <font color="blue">SGDRC: Software-Defined Dynamic Resource Control for Concurrent DNN Inference on NVIDIA GPUs</font></strong><br>
-Yongkang Zhang, Haoxuan Yu, Chenxia Han, Cheng Wang, Baotong Lu, <strong>Yunzhe Li</strong>, Zhifeng Jiang, Yang Li, Xiaowen Chu and Huaicheng Li<br>
-ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming</p>
-</li>
-</ul>
+The following Lucide icons are derived from the Feather project:
 
-<h3 id="year2024"><font color="#666699">2024</font></h3>
-<ul>
-<li>
-<p><strong>[ICDCS 2024] <font color="blue">Anole: Adapting Diverse Compressed Models for Cross-scene Prediction on Mobile Devices</font></strong><br>
-<strong>Yunzhe Li</strong>, Hongzi Zhu, Zhuohong Deng, Yunlong Cheng, Liang Zhang, Shan Chang and Minyi Guo<br>
-IEEE International Conference on Distributed Computing Systems</p>
-</li>
-<li>
-<p><strong>[TC 2024] <font color="blue">Novas: Tackling Online Dynamic Video Analytics with Service Adaptation at Mobile Edge Servers</font></strong><br>
-Liang Zhang, Hongzi Zhu, Wen Fei, <strong>Yunzhe Li</strong>, Mingjin Zhang, Jiannong Cao and Minyi Guo<br>
-IEEE Transactions on Computers</p>
-</li>
-</ul>
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
 
-<h3 id="year2022"><font color="#666699">2022</font></h3>
-<ul>
-<li>
-<p><strong>[NeurIPS 2022] <font color="blue">MoGDE: Boosting Mobile Monocular 3D Object Detection with Ground Depth Estimation</font></strong><br>
-Yunsong Zhou, Quan Liu, Hongzi Zhu, <strong>Yunzhe Li</strong>, Shan Chang and Minyi Guo<br>
-Conference on Neural Information Processing Systems</p>
-</li>
-</ul>
+The MIT License (MIT) (for the icons listed above)
 
-<h3 id="year2020"><font color="#666699">2020</font></h3>
-<ul>
-<li>
-<p><strong>[TMC 2020] <font color="blue">SmartSO: Chinese Character and Stroke Order Recognition With Smartwatch</font></strong><br>
-Jian Zhang, Hongliang Bi, Yanjiao Chen, Qian Zhang, Zhaoyuan Fu, <strong>Yunzhe Li</strong> and Zeyu Li<br>
-IEEE Transactions on Mobile Computing</p>
-</li>
-</ul>
+Copyright (c) 2013-present Cole Bemis
 
-<hr>
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-<h3 id="Awards">Awards</h3>
-<ul>
-<li> Shanghai Outstanding Graduate, 2026 </li>
-<li> ICDCS Distinguished Paper Award, 2025 </li>
-<li> KubeEdge Rising Star Award, Cloud Native Computing Foundation, 2023 </li>
-<li> Nomination Award for Excellent Teaching Assistant, Shanghai Jiao Tong University, 2022 </li>
-<li> Outstanding Graduates of <a href="https://hyxt.whu.edu.cn/">Hongyi Honor College</a>, Wuhan University, 2021 </li>
-</ul>
-  
-<hr>
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-<h3 id="Services">Services</h3>
-<ul>
-<li> Journal Reviewer: IEEE Transactions on Parallel and Distributed Systems, IEEE Internet of Things Journal, IEEE Transactions on Vehicular Technology. </li>
-<li> Teaching Assistant: CS2307 Computer Organization, Spring 2022, Fall 2022, Fall 2023, Fall 2024. </li>
-</ul>
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-</div> 
- 
+  -->
 </body>
-
 </html>
